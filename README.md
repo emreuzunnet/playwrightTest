@@ -188,20 +188,6 @@ python app.py  # port=5000 kullanıyor
 
 ---
 
-## Sonraki Adımlar
-
-Bu projeyi tamamladıktan sonra:
-
-1. **Kendi Flask uygulamanı test et** — Aynı Playwright MCP
-   prompt'larını gerçek projelerde kullan
-2. **OWASP WSTG RAG MCP'yi ekle** — Test metodolojilerini
-   otomatik olarak Claude'a sağla
-3. **CI/CD'ye entegre et** — GitHub Actions'da Playwright
-   testlerini otomatik çalıştır
-4. **Ekibinle paylaş** — Skills ve hook'ları repo'ya commit et
-
----
-
 ## Lisans
 
 Bu proje sadece eğitim amaçlıdır.
